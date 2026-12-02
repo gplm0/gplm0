@@ -15,9 +15,6 @@
 ---
 
 ### 📌 Overview &amp; Availability
-
-- 📍 **Location:** Kidapawan City, North Cotabato, Philippines (Open to remote roles, internships, and collaborations)
-- 🎓 **Education:** Information Technology Scholar, Notre Dame of Kidapawan College (NDKC)
 - 🎯 **Seeking:** Software Engineering / AI / DevOps internships, freelance builds, and open-source or research collaborations
 - 🔭 **Current Focus:** Scaling full-stack cloud applications, multi-agent AI orchestration, and local LLM workflows
 - 💡 **Engineering Approach:** I prioritize system architecture, data flow, and failure modes before writing code
