@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi 👋, I'm GP</h1>
-  <p><strong>Full-Stack &amp; AI Systems Developer</strong> | IT Scholar @ NDKC</p>
+  <p><strong>Full-Stack &amp;</p>
   <p>Building scalable cloud web apps, multi-agent AI workflows, and reliable DevOps pipelines.</p>
   <p>
     <a href="https://www.linkedin.com/in/gp-lumacad-2414bb307" target="_blank" rel="noreferrer">
